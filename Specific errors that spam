@@ -1,0 +1,38 @@
+Exception drawing Milian_Mechanoid_PawnIII39319: System.NullReferenceException: Object reference not set to an instance of an object
+[Ref 6D8F2A36]
+  at Verse.PawnRenderer.BaseHeadOffsetAt (Verse.Rot4 rotation) [0x00008] in <b7c18af6909f4623bed21df58cc9b431>:0 
+    - TRANSPILER rimworld.erdelf.alien_race.main: IEnumerable`1 AlienRace.HarmonyPatches:BaseHeadOffsetAtTranspiler(IEnumerable`1 instructions)
+    - POSTFIX rimworld.erdelf.alien_race.main: Void AlienRace.HarmonyPatches:BaseHeadOffsetAtPostfix(Vector3& __result, Rot4 rotation, Pawn ___pawn)
+(wrapper dynamic-method) MonoMod.Utils.DynamicMethodDefinition.Glue:AbiFixup<UnityEngine.Vector3 Verse.PawnRenderer:BaseHeadOffsetAt(Verse.Rot4),UnityEngine.Vector3 Verse.PawnRenderer.BaseHeadOffsetAt_Patch1(Verse.PawnRenderer, Verse.Rot4)>(Verse.PawnRenderer,UnityEngine.Vector3&,Verse.Rot4)
+  at Milira.PawnRenderNodeWorker_MilianHead.OffsetFor (Verse.PawnRenderNode node, Verse.PawnDrawParms parms, UnityEngine.Vector3& pivot) [0x00015] in <e454d1f742404675a6fec0cbf875b103>:0 
+  at Verse.PawnRenderNode.GetTransform (Verse.PawnDrawParms parms, UnityEngine.Vector3& offset, UnityEngine.Vector3& pivot, UnityEngine.Quaternion& rotation, UnityEngine.Vector3& scale) [0x00007] in <b7c18af6909f4623bed21df58cc9b431>:0 
+  at Verse.PawnRenderTree.TryGetMatrix (Verse.PawnRenderNode node, Verse.PawnDrawParms parms, UnityEngine.Matrix4x4& matrix) [0x00045] in <b7c18af6909f4623bed21df58cc9b431>:0 
+  at Verse.PawnRenderTree.ParallelPreDraw (Verse.PawnDrawParms parms) [0x00089] in <b7c18af6909f4623bed21df58cc9b431>:0 
+  at Verse.PawnRenderer.ParallelGetPreRenderResults (UnityEngine.Vector3 drawLoc, System.Nullable`1[T] rotOverride, System.Boolean neverAimWeapon, System.Boolean disableCache) [0x0021e] in <b7c18af6909f4623bed21df58cc9b431>:0 
+    - TRANSPILER rimworld.erdelf.alien_race.main: IEnumerable`1 AlienRace.HarmonyPatches:PostureTranspiler(IEnumerable`1 instructions)
+(wrapper dynamic-method) MonoMod.Utils.DynamicMethodDefinition.Glue:AbiFixup<Verse.PawnRenderer+PreRenderResults Verse.PawnRenderer:ParallelGetPreRenderResults(UnityEngine.Vector3, System.Nullable`1[[Verse.Rot4, Assembly-CSharp, Version=1.6.9438.37393, Culture=neutral, PublicKeyToken=null]], System.Boolean, System.Boolean),Verse.PawnRenderer+PreRenderResults Verse.PawnRenderer.ParallelGetPreRenderResults_Patch1(Verse.PawnRenderer, UnityEngine.Vector3, System.Nullable`1[[Verse.Rot4, Assembly-CSharp, Version=1.6.9438.37393, Culture=neutral, PublicKeyToken=null]], System.Boolean, System.Boolean)>(Verse.PawnRenderer,Verse.PawnRenderer/PreRenderResults&,UnityEngine.Vector3,System.Nullable`1<Verse.Rot4>,bool,bool)
+  at Verse.PawnRenderer.ParallelPreRenderPawnAt (UnityEngine.Vector3 drawLoc, System.Nullable`1[T] rotOverride, System.Boolean neverAimWeapon) [0x00000] in <b7c18af6909f4623bed21df58cc9b431>:0 
+  at Verse.PawnRenderer.RenderPawnAt (UnityEngine.Vector3 drawLoc, System.Nullable`1[T] rotOverride, System.Boolean neverAimWeapon) [0x00013] in <b7c18af6909f4623bed21df58cc9b431>:0 
+  at Verse.PawnRenderer.DynamicDrawPhaseAt (Verse.DrawPhase phase, UnityEngine.Vector3 drawLoc, System.Nullable`1[T] rotOverride, System.Boolean neverAimWeapon) [0x0001d] in <b7c18af6909f4623bed21df58cc9b431>:0 
+  at Verse.Pawn.DynamicDrawPhaseAt (Verse.DrawPhase phase, UnityEngine.Vector3 drawLoc, System.Boolean flip) [0x0000f] in <b7c18af6909f4623bed21df58cc9b431>:0 
+  at Verse.Thing.DynamicDrawPhase (Verse.DrawPhase phase) [0x00017] in <b7c18af6909f4623bed21df58cc9b431>:0 
+  at Verse.DynamicDrawManager.DrawDynamicThings () [0x000ec] in <b7c18af6909f4623bed21df58cc9b431>:0 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+Verse.Log:Error (string)
+Verse.DynamicDrawManager:DrawDynamicThings ()
+Verse.Map:MapUpdate ()
+Verse.Game:UpdatePlay ()
+Verse.Root_Play:Update ()
+
+
+
+
+
+Exception drawing Milian_Mechanoid_PawnIII39319: System.NullReferenceException: Object reference not set to an instance of an object
+[Ref 6D8F2A36] Duplicate stacktrace, see ref for original
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+Verse.Log:Error (string)
+Verse.DynamicDrawManager:DrawDynamicThings ()
+Verse.Map:MapUpdate ()
+Verse.Game:UpdatePlay ()
+Verse.Root_Play:Update ()
